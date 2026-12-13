@@ -91,6 +91,7 @@ import * as melee_spear_sweep from "./melee/spear-sweep.js";
 import * as melee_spin_slash from "./melee/spin-slash.js";
 import * as melee_sword_slash from "./melee/sword-slash.js";
 import * as melee_thrust from "./melee/thrust.js";
+import * as melee_thunder_cleave from "./melee/thunder-cleave.js";
 import * as melee_uppercut from "./melee/uppercut.js";
 import * as melee_whip_crack from "./melee/whip-crack.js";
 import * as impacts_blunt_hit from "./impacts/blunt-hit.js";
@@ -102,6 +103,7 @@ import * as impacts_hit_flash from "./impacts/hit-flash.js";
 import * as impacts_hit_spark from "./impacts/hit-spark.js";
 import * as impacts_impact_frame from "./impacts/impact-frame.js";
 import * as impacts_parry from "./impacts/parry.js";
+import * as impacts_power_punch from "./impacts/power-punch.js";
 import * as impacts_ricochet from "./impacts/ricochet.js";
 import * as impacts_shield_block from "./impacts/shield-block.js";
 import * as projectiles_arrow from "./projectiles/arrow.js";
@@ -339,6 +341,7 @@ export const effects = {
   "melee/spin-slash": melee_spin_slash,
   "melee/sword-slash": melee_sword_slash,
   "melee/thrust": melee_thrust,
+  "melee/thunder-cleave": melee_thunder_cleave,
   "melee/uppercut": melee_uppercut,
   "melee/whip-crack": melee_whip_crack,
   "impacts/blunt-hit": impacts_blunt_hit,
@@ -350,6 +353,7 @@ export const effects = {
   "impacts/hit-spark": impacts_hit_spark,
   "impacts/impact-frame": impacts_impact_frame,
   "impacts/parry": impacts_parry,
+  "impacts/power-punch": impacts_power_punch,
   "impacts/ricochet": impacts_ricochet,
   "impacts/shield-block": impacts_shield_block,
   "projectiles/arrow": projectiles_arrow,
